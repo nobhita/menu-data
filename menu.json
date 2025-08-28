@@ -1,0 +1,714 @@
+[
+  {
+    "id": 1,
+    "nama": "Paket Ikan Gurami",
+    "kategori": "makanan",
+    "harga": 32000,
+    "deskripsi": "Ikan Gurami Bakar / Goreng + Nasi + Lalapan + Sambal dan Es Teh",
+    "tersedia": true
+  },
+  {
+    "id": 2,
+    "nama": "Paket Ayam",
+    "kategori": "makanan", 
+    "harga": 23000,
+    "deskripsi": "Ayam Bakar / Goreng + Nasi + Lalapan + Sambal dan Es Teh",
+    "tersedia": true
+  },
+  {
+    "id": 3,
+    "nama": "Paket Ikan Lele",
+    "kategori": "makanan",
+    "harga": 15000,
+    "deskripsi": "Ikan Lele Bakar / Goreng + Nasi + Lalapan + Sambal dan Es Teh",
+    "tersedia": true
+  },
+  {
+    "id": 4,
+    "nama": "Paket Ikan Dorang",
+    "kategori": "makanan",
+    "harga": 20000,
+    "deskripsi": "Ikan Dorang Bakar / Goreng + Nasi + Lalapan + Sambal dan Es Teh",
+    "tersedia": true
+  },
+  {
+    "id": 5,
+    "nama": "Paket Ikan Blanak",
+    "kategori": "makanan",
+    "harga": 18000,
+    "deskripsi": "Ikan Blanak Bakar / Goreng + Nasi + Lalapan + Sambal dan Es Teh",
+    "tersedia": true
+  },
+  {
+    "id": 6,
+    "nama": "Soto lamongan",
+    "kategori": "makanan",
+    "harga": 12000,
+    "deskripsi": "Soto lamongan dengan koya yang khas",
+    "tersedia": true
+  },
+  {
+    "id": 7,
+    "nama": "Paket Telur",
+    "kategori": "makanan",
+    "harga": 12000,
+    "deskripsi": "Telur Bakar / Goreng (ceplok / dadar) + Nasi + Lalapan + Sambal dan Es Teh",
+    "tersedia": true
+  },
+  {
+    "id": 8,
+    "nama": "Paket Tahu Tempe",
+    "kategori": "makanan",
+    "harga": 12000,
+    "deskripsi": "Tahu / Tempe Bakar / Goreng + Nasi + Lalapan + Sambal dan Es Teh",
+    "tersedia": true
+  },
+  {
+    "id": 9,
+    "nama": "Beef Burger",
+    "kategori": "camilan",
+    "harga": 15000,
+    "deskripsi": "Burger daging sapi dengan sayuran segar dan saus spesial",
+    "tersedia": true
+  },
+  {
+    "id": 10,
+    "nama": "Chicken Burger",
+    "kategori": "camilan",
+    "harga": 12000,
+    "deskripsi": "Ayam gurih dengan selada segar, tomat, dan saus mayo nikmat",
+    "tersedia": true
+  },
+   {
+    "id": 11,
+    "nama": "Udang Tepung Crispy",
+    "kategori": "makanan",
+    "harga": 25000,
+    "deskripsi": "udang di balut tepung crispy kriuk",
+    "tersedia": true
+  },
+  {
+    "id": 12,
+    "nama": "Udang Asam Manis",
+    "kategori": "makanan", 
+    "harga": 25000,
+    "deskripsi": "Udang goreng asam manis ala GG",
+    "tersedia": true
+  },
+  {
+    "id": 13,
+    "nama": "POP Mie",
+    "kategori": "makanan",
+    "harga": 8000,
+    "deskripsi": "POP Mie / Sedap CUP Varian Lengkap Goreng / Kuah dari yang biasa hingga pedas",
+    "tersedia": true
+  },
+  {
+    "id": 14,
+    "nama": "Mie Instan",
+    "kategori": "makanan",
+    "harga": 6000,
+    "deskripsi": "Sedaap / Indomie goreng / kuah varian lengkap",
+    "tersedia": true
+  },
+  {
+    "id": 15,
+    "nama": "Spagetti Carbonara",
+    "kategori": "makanan",
+    "harga": 8000,
+    "deskripsi": "Pasta creamy dengan saus ke",
+    "tersedia": true
+  },
+  {
+    "id": 16,
+    "nama": "Spagetti Bolognise",
+    "kategori": "makanan",
+    "harga": 8000,
+    "deskripsi": "Pasta klasik dengan saus tomat",
+    "tersedia": true
+  },
+  {
+    "id": 17,
+    "nama": "Spagetti Oglio Olio",
+    "kategori": "makanan",
+    "harga": 8000,
+    "deskripsi": "Pasta ringan dengan bawang putih, cabai, dan olive oil",
+    "tersedia": true
+  },
+  {
+    "id": 18,
+    "nama": "Toping Sayur",
+    "kategori": "makanan",
+    "harga": 1000,
+    "deskripsi": "Tambahan sayuran segar",
+    "tersedia": true
+  },
+  {
+    "id": 19,
+    "nama": "Toping Rawit",
+    "kategori": "makanan",
+    "harga": 1000,
+    "deskripsi": "Tambahan cabai pedas nagih",
+    "tersedia": true
+  },
+  {
+    "id": 20,
+    "nama": "Toping Mozarella",
+    "kategori": "makanan",
+    "harga": 3000,
+    "deskripsi": "Keju leleh ekstra nikmat",
+    "tersedia": true
+  },
+   {
+    "id": 21,
+    "nama": "Toping Bakso",
+    "kategori": "makanan",
+    "harga": 2000,
+    "deskripsi": "Tambahan bakso gurih untuk sensasi berbeda",
+    "tersedia": true
+  },
+  {
+    "id": 22,
+    "nama": "Risol Mayo",
+    "kategori": "camilan", 
+    "harga": 3000,
+    "deskripsi": "Risol renyah isi mayo creamy",
+    "tersedia": true
+  },
+  {
+    "id": 23,
+    "nama": "Tahu Bakso",
+    "kategori": "camilan",
+    "harga": 2500,
+    "deskripsi": "Tahu Bakso Asli Ungaran",
+    "tersedia": true
+  },
+  {
+    "id": 24,
+    "nama": "Gorengan Mendoan",
+    "kategori": "camilan",
+    "harga": 1000,
+    "deskripsi": "Gorengan mendoan tempe tepung ala GG",
+    "tersedia": true
+  },
+  {
+    "id": 25,
+    "nama": "Gorengan Bakwan",
+    "kategori": "camilan",
+    "harga": 1000,
+    "deskripsi": "Gorengan bakwan ala GG",
+    "tersedia": true
+  },
+  {
+    "id": 26,
+    "nama": "Pisang Goreng",
+    "kategori": "camilan",
+    "harga": 2000,
+    "deskripsi": "Pisang manis dengan balutan tepung renyah",
+    "tersedia": true
+  },
+  {
+    "id": 27,
+    "nama": "Kentang Goreng",
+    "kategori": "camilan",
+    "harga": 8000,
+    "deskripsi": "Kentang goreng renyah ala café",
+    "tersedia": true
+  },
+  {
+    "id": 28,
+    "nama": "Singkong Keju",
+    "kategori": "camilan",
+    "harga": 9000,
+    "deskripsi": "Singkong goreng garing dengan taburan keju dan coklat leleh",
+    "tersedia": true
+  },
+  {
+    "id": 29,
+    "nama": "Roti Bakar",
+    "kategori": "camilan",
+    "harga": 8000,
+    "deskripsi": "Roti sisir premium dibakar dan di kasih Coklat",
+    "tersedia": true
+  },
+  {
+    "id": 30,
+    "nama": "Platern",
+    "kategori": "camilan",
+    "harga": 10000,
+    "deskripsi": "Sosis, Nugget, dan kentang Goreng",
+    "tersedia": true
+  },
+   {
+    "id": 31,
+    "nama": "Premium platern",
+    "kategori": "camilan",
+    "harga": 12000,
+    "deskripsi": "Sosis Premium, Nugget Premium dan Kentang Goreng",
+    "tersedia": true
+  },
+  {
+    "id": 32,
+    "nama": "Es Kepal Milo",
+    "kategori": "minuman", 
+    "harga": 9000,
+    "deskripsi": "Es Serut coklat Milo yang berenergi",
+    "tersedia": true
+  },
+  {
+    "id": 33,
+    "nama": "Es Serut Pelangi",
+    "kategori": "minuman",
+    "harga": 8000,
+    "deskripsi": "Es Serut yang berwarna",
+    "tersedia": true
+  },
+  {
+    "id": 34,
+    "nama": "Es Coklat GG",
+    "kategori": "minuman",
+    "harga": 10000,
+    "deskripsi": "Es Coklat Ala GG Cafe yang nikmat",
+    "tersedia": true
+  },
+  {
+    "id": 35,
+    "nama": "Es Latte ala Cafe",
+    "kategori": "minuman",
+    "harga": 13000,
+    "deskripsi": "pilihan Latte : Mathca, Taro, Strawberry , dan Coklat",
+    "tersedia": true
+  },
+  {
+    "id": 36,
+    "nama": "Es GG Kopi",
+    "kategori": "minuman",
+    "harga": 10000,
+    "deskripsi": "Kopi Spesial dari GG Cafe",
+    "tersedia": true
+  },
+  {
+    "id": 37,
+    "nama": "Es Soda Gembira",
+    "kategori": "minuman",
+    "harga": 12000,
+    "deskripsi": "Soda manis dengan susu segar",
+    "tersedia": true
+  },
+  {
+    "id": 38,
+    "nama": "Milkshake Ice Cream",
+    "kategori": "minuman",
+    "harga": 10000,
+    "deskripsi": "Milkshake creamy dengan es krim",
+    "tersedia": true
+  },
+  {
+    "id": 39,
+    "nama": "Milk Tea",
+    "kategori": "minuman",
+    "harga": 7000,
+    "deskripsi": "Teh plus susu lembut dan segar, ES / Hangat",
+    "tersedia": true
+  },
+  {
+    "id": 40,
+    "nama": "Es Cappucino Cincau",
+    "kategori": "minuman",
+    "harga": 7000,
+    "deskripsi": "Cappuccino creamy dengan cincau kenyal dan ditambah gula aren yang kental",
+    "tersedia": true
+  },
+   {
+    "id": 41,
+    "nama": "Jeruk Manis",
+    "kategori": "minuman",
+    "harga": 6000,
+    "deskripsi": "Perasan jeruk segar manis Es / Hangat",
+    "tersedia": true
+  },
+  {
+    "id": 42,
+    "nama": "Jeruk Nipis",
+    "kategori": "minuman", 
+    "harga": 6000,
+    "deskripsi": "Perasan jeruk nipis segar dan menyegarkan Es / Hangat",
+    "tersedia": true
+  },
+  {
+    "id": 43,
+    "nama": "Kopi Gooday",
+    "kategori": "minuman",
+    "harga": 5000,
+    "deskripsi": "Kopi instan Coklat, Vanila Late, Mochachino Es / Hangat",
+    "tersedia": true
+  },
+  {
+    "id": 44,
+    "nama": "Kopi Gooday Freeze",
+    "kategori": "minuman",
+    "harga": 6000,
+    "deskripsi": "Minuman Kopi dingin yang bikin seger",
+    "tersedia": true
+  },
+  {
+    "id": 45,
+    "nama": "Kopi Gooday Vanila Latte",
+    "kategori": "minuman",
+    "harga": 5000,
+    "deskripsi": "Kopi Instan siap saji enak Es / Hangat",
+    "tersedia": true
+  },
+  {
+    "id": 46,
+    "nama": "Milo",
+    "kategori": "minuman",
+    "harga": 5000,
+    "deskripsi": "Minuman cokelat & susu favorit. (Es / Hangat)",
+    "tersedia": true
+  },
+  {
+    "id": 47,
+    "nama": "Ovaltine",
+    "kategori": "minuman",
+    "harga": 5000,
+    "deskripsi": "Minuman cokelat & susu favorit. (Es / Hangat)",
+    "tersedia": true
+  },
+  {
+    "id": 48,
+    "nama": "Champion",
+    "kategori": "minuman",
+    "harga": 5000,
+    "deskripsi": "Minuman cokelat & susu favorit. (Es / Hangat)",
+    "tersedia": true
+  },
+  {
+    "id": 49,
+    "nama": "Beng Beng drink",
+    "kategori": "minuman",
+    "harga": 5000,
+    "deskripsi": "Minuman cokelat & susu favorit. (Es / Hangat)",
+    "tersedia": true
+  },
+  {
+    "id": 50,
+    "nama": "Dancow",
+    "kategori": "minuman",
+    "harga": 7000,
+    "deskripsi": "Minuman cokelat & susu favorit. (Es / Hangat)",
+    "tersedia": true
+  },
+   {
+    "id": 51,
+    "nama": "Energen",
+    "kategori": "minuman",
+    "harga": 5000,
+    "deskripsi": "Minuman sereal cokelat & susu favorit. (Es / Hangat)",
+    "tersedia": true
+  },
+  {
+    "id": 52,
+    "nama": "Chocolatos drink",
+    "kategori": "minuman", 
+    "harga": 5000,
+    "deskripsi": "Minuman cokelat & susu favorit. (Es / Hangat)",
+    "tersedia": true
+  },
+  {
+    "id": 53,
+    "nama": "Extrajoss",
+    "kategori": "minuman",
+    "harga": 5000,
+    "deskripsi": "minuman energi",
+    "tersedia": true
+  },
+  {
+    "id": 54,
+    "nama": "Kopi ABC Susu",
+    "kategori": "minuman",
+    "harga": 5000,
+    "deskripsi": "Kopi Instan ABC siap saji enak",
+    "tersedia": true
+  },
+  {
+    "id": 55,
+    "nama": "Kopi ABC Klepon",
+    "kategori": "minuman",
+    "harga": 5000,
+    "deskripsi": "Kopi Instan ABC siap saji enak",
+    "tersedia": true
+  },
+  {
+    "id": 56,
+    "nama": "Kopi Kapal Api Spesial MIX",
+    "kategori": "minuman",
+    "harga": 5000,
+    "deskripsi": "Kopi Instan siap saji dari Kapal Api",
+    "tersedia": true
+  },
+  {
+    "id": 57,
+    "nama": "Black Coffe Kapal Api",
+    "kategori": "minuman",
+    "harga": 5000,
+    "deskripsi": "Kopi hitam siap saji dari Kapal Api",
+    "tersedia": true
+  },
+  {
+    "id": 58,
+    "nama": "Black Coffe Nescafe",
+    "kategori": "minuman",
+    "harga": 5000,
+    "deskripsi": "Kopi hitam siap saji dari nescafe",
+    "tersedia": true
+  },
+  {
+    "id": 59,
+    "nama": "Luwak White Kopi",
+    "kategori": "minuman",
+    "harga": 5000,
+    "deskripsi": "Kopi Instan siap saji enak",
+    "tersedia": true
+  },
+  {
+    "id": 60,
+    "nama": "Coffemix",
+    "kategori": "minuman",
+    "harga": 5000,
+    "deskripsi": "Kopi Instan siap saji enak",
+    "tersedia": true
+  },
+   {
+    "id": 61,
+    "nama": "Nutrisari",
+    "kategori": "minuman",
+    "harga": 4000,
+    "deskripsi": "Minuman serbuk buah segar.",
+    "tersedia": true
+  },
+  {
+    "id": 62,
+    "nama": "Pop Ice",
+    "kategori": "minuman", 
+    "harga": 5000,
+    "deskripsi": "Minuman serbuk aneka rasa segar",
+    "tersedia": true
+  },
+  {
+    "id": 63,
+    "nama": "Susu Kental Manis",
+    "kategori": "minuman",
+    "harga": 5000,
+    "deskripsi": "Minuman hangat atau dingin manis dan creamy coklat / vanila.",
+    "tersedia": true
+  },
+  {
+    "id": 64,
+    "nama": "Kopi Gula Aren",
+    "kategori": "minuman",
+    "harga": 5000,
+    "deskripsi": "Minuman hangat atau dingin manis dan creamy.",
+    "tersedia": true
+  },
+  {
+    "id": 65,
+    "nama": "Kopi Torabika Cappucino",
+    "kategori": "minuman",
+    "harga": 5000,
+    "deskripsi": "Kopi Instan siap saji dari torabika",
+    "tersedia": true
+  },
+  {
+    "id": 66,
+    "nama": "Nasi Putih",
+    "kategori": "makanan",
+    "harga": 3000,
+    "deskripsi": "Nasih putih dari beras premium",
+    "tersedia": true
+  },
+  {
+    "id": 67,
+    "nama": "Nasi Goreng",
+    "kategori": "makanan",
+    "harga": 15000,
+    "deskripsi": "Nasi goreng spesial dengan bumbu rempah",
+    "tersedia": true
+  },
+  {
+    "id": 68,
+    "nama": "Mie Goreng",
+    "kategori": "makanan",
+    "harga": 15000,
+    "deskripsi": "Mie goreng gurih dengan sayuran dan topping",
+    "tersedia": true
+  },
+  {
+    "id": 69,
+    "nama": "Terong Crispy",
+    "kategori": "makanan",
+    "harga": 7000,
+    "deskripsi": "Terong goreng tepung garing",
+    "tersedia": true
+  },
+  {
+    "id": 70,
+    "nama": "Tumis Taoge",
+    "kategori": "makanan",
+    "harga": 7000,
+    "deskripsi": "Taoge segar ditumis bawang putih",
+    "tersedia": true
+  },
+   {
+    "id": 71,
+    "nama": "Tumis Kangkung",
+    "kategori": "makanan",
+    "harga": 7000,
+    "deskripsi": "Kangkung segar ditumis pedas asin",
+    "tersedia": true
+  },
+  {
+    "id": 72,
+    "nama": "Ikan Gurami",
+    "kategori": "makanan", 
+    "harga": 26000,
+    "deskripsi": "Ikan Gurami Bakar / Goreng + Lalapan + Sambal",
+    "tersedia": true
+  },
+  {
+    "id": 73,
+    "nama": "Ikan lele",
+    "kategori": "makanan",
+    "harga": 11000,
+    "deskripsi": "Ikan lele Bakar / Goreng + Lalapan + Sambal",
+    "tersedia": true
+  },
+  {
+    "id": 74,
+    "nama": "Ikan Dorang",
+    "kategori": "makanan",
+    "harga": 16000,
+    "deskripsi": "Ikan Dorang Bakar / Goreng + Lalapan + Sambal",
+    "tersedia": true
+  },
+  {
+    "id": 75,
+    "nama": "Ikan Blanak",
+    "kategori": "makanan",
+    "harga": 14000,
+    "deskripsi": "Ikan Blanak Bakar / Goreng + Lalapan + Sambal",
+    "tersedia": true
+  },
+  {
+    "id": 76,
+    "nama": "Ayam",
+    "kategori": "makanan",
+    "harga": 18000,
+    "deskripsi": "Ayam Bakar / Goreng + Lalapan + Sambal",
+    "tersedia": true
+  },
+  {
+    "id": 77,
+    "nama": "Air Mineral 600 Ml",
+    "kategori": "minuman",
+    "harga": 4000,
+    "deskripsi": "Air mineral / dingin atau normal",
+    "tersedia": true
+  },
+  {
+    "id": 78,
+    "nama": "Air Mineral 220 - 330 Ml",
+    "kategori": "minuman",
+    "harga": 3000,
+    "deskripsi": "Mie goreng gurih dengan sayuran dan topping",
+    "tersedia": true
+  },
+  {
+    "id": 79,
+    "nama": "Sprite",
+    "kategori": "minuman",
+    "harga": 6000,
+    "deskripsi": "Minuman soda segar dengan rasa lemon-lime",
+    "tersedia": true
+  },
+  {
+    "id": 80,
+    "nama": "fanta",
+    "kategori": "minuman",
+    "harga": 6000,
+    "deskripsi": "Soda manis dengan rasa buah segar",
+    "tersedia": true
+  },
+   {
+    "id": 81,
+    "nama": "Pulpy Orange",
+    "kategori": "minuman",
+    "harga": 7000,
+    "deskripsi": "Minuman jeruk segar dengan bulir buah asli",
+    "tersedia": true
+  },
+  {
+    "id": 82,
+    "nama": "Coca - Cola",
+    "kategori": "minuman", 
+    "harga": 6000,
+    "deskripsi": "Soda klasik dengan rasa khas menyegarkan",
+    "tersedia": true
+  },
+  {
+    "id": 83,
+    "nama": "Es Teh Jumbo",
+    "kategori": "minuman",
+    "harga": 3000,
+    "deskripsi": "Teh tawar / manis dingin dalam ukuran ekstra besar",
+    "tersedia": true
+  },
+  {
+    "id": 84,
+    "nama": "Teh Hangat",
+    "kategori": "minuman",
+    "harga": 3000,
+    "deskripsi": "Teh tawar / manis hangat yang enak",
+    "tersedia": true
+  },
+  {
+    "id": 85,
+    "nama": "Dimsum Ayam",
+    "kategori": "camilan",
+    "harga": 13000,
+    "deskripsi": "Dimsum Premium dengan Pilihan Saos Keju, Mentai, Chili Oil",
+    "tersedia": true
+  },
+  {
+    "id": 86,
+    "nama": "Dimsum udang",
+    "kategori": "camilan",
+    "harga": 13000,
+    "deskripsi": "Dimsum Premium dengan Pilihan Saos Keju, Mentai, Chili Oil",
+    "tersedia": true
+  },
+  {
+    "id": 87,
+    "nama": "Dimsum Mercon",
+    "kategori": "camilan",
+    "harga": 13000,
+    "deskripsi": "Dimsum Premium dengan Pilihan Saos Keju, Mentai, Chili Oil",
+    "tersedia": true
+  },
+  {
+    "id": 88,
+    "nama": "Toping Telur",
+    "kategori": "makanan",
+    "harga": 3000,
+    "deskripsi": "Telur untuk Toping",
+    "tersedia": true
+  },
+  {
+    "id": 89,
+    "nama": "Tahu petis",
+    "kategori": "camilan",
+    "harga": 1500,
+    "deskripsi": "gorengan tahu yang di dalamnya ada petis yang lumer enak",
+    "tersedia": true
+  }
+]
